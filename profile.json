@@ -1,0 +1,33 @@
+{
+    "name": "Akshay Homkar",
+    "role": "Assistant Professor | Web Developer | Cyber Security Enthusiast",
+    "about": "Experienced educator in web development and cyber security with focus on practical implementation.",
+    "skills": [
+        {
+            "name": "HTML/CSS",
+            "level": 90
+        },
+        {
+            "name": "JavaScript",
+            "level": 85
+        },
+        {
+            "name": "PHP",
+            "level": 80
+        },
+        {
+            "name": "Cyber Security",
+            "level": 75
+        }
+    ],
+    "projects": [
+        {
+            "title": "Timetable Generator",
+            "desc": "Automated scheduling system"
+        },
+        {
+            "title": "Student Portal",
+            "desc": "Full-stack academic system"
+        }
+    ]
+}

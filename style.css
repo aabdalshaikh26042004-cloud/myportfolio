@@ -1,0 +1,30 @@
+body {
+    font-family: 'Segoe UI';
+    background: #f5f7fa;
+}
+
+.hero {
+    margin-top: 80px;
+    padding: 40px;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: white;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.progress {
+    height: 20px;
+    margin-bottom: 10px;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
